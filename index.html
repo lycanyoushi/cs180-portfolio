@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=f57bafda-ac54-44f3-9d41-31a2abd5ef80
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=f57bafda-ac54-44f3-9d41-31a2abd5ef80
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="CS180 Project 0: Becoming Friends with Your Camera" />
+        <meta name="author" content="Ang Cheng Jun, Lucas" />
+        <title>Becoming Friends with Your Camera | CS180 Project 0</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Start Bootstrap Grayscale core CSS (includes Bootstrap). -->
+        <link href="css/styles.css" rel="stylesheet" />
+        <!-- Project-specific overrides. -->
+        <link href="css/project.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav" aria-label="Primary navigation">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="#page-top">CS180 · Project 0</a>
+                <button
+                    class="navbar-toggler navbar-toggler-right"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarResponsive"
+                    aria-controls="navbarResponsive"
+                    aria-expanded="false"
+                    aria-label="Open navigation"
+                >
+                    Menu
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#overview">Overview</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#part-1">Part 1</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#part-2">Part 2</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#part-3">Part 3</a></li>
+                        <li class="nav-item"><a class="nav-link" href="project1/">Project 1</a></li>
+                    <li class="nav-item"><a class="nav-link" href="project2/">Project 2</a></li>
+<li class="nav-item"><a class="nav-link" href="project3/">Project 3</a></li>
+<li class="nav-item"><a class="nav-link" href="project4/">Project 4</a></li>
+</ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Masthead -->
+        <header class="masthead">
+            <div class="hero-grid" aria-hidden="true"></div>
+            <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center position-relative">
+                <div class="hero-copy text-center">
+                    <p class="eyebrow text-white-50 mb-3">CS180 · Intro to Computer Vision</p>
+                    <h1 class="mx-auto my-0">Becoming Friends<br />with Your Camera</h1>
+                    <p class="hero-summary mx-auto mt-4 mb-4">
+                        An exploration of camera position, focal length, and perspective.
+                    </p>
+                    <p class="hero-byline mb-5">Project 0 by <span class="editable">Ang Cheng Jun, Lucas</span></p>
+                    <a class="btn btn-primary" href="#overview">View the experiments</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Overview -->
+            <section class="overview-section" id="overview">
+                <div class="container px-4 px-lg-5">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8 text-center">
+                            <p class="eyebrow text-primary">Overview</p>
+                            <h2 class="section-title">Three ways to see perspective</h2>
+                            <p class="section-intro">
+                                This page documents three camera experiments: a portrait comparison, an architectural comparison, and a dolly zoom sequence.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="row g-4 mt-4">
+                        <div class="col-md-4">
+                            <a class="overview-card" href="#part-1">
+                                <span class="overview-number">01</span>
+                                <h3>Portrait</h3>
+                                <p>Close and wide compared with distant and zoomed.</p>
+                            </a>
+                        </div>
+                        <div class="col-md-4">
+                            <a class="overview-card" href="#part-2">
+                                <span class="overview-number">02</span>
+                                <h3>Architecture</h3>
+                                <p>A distant facade compared with a closer viewpoint.</p>
+                            </a>
+                        </div>
+                        <div class="col-md-4">
+                            <a class="overview-card" href="#part-3">
+                                <span class="overview-number">03</span>
+                                <h3>Dolly zoom</h3>
+                                <p>A sequence that keeps the subject size nearly fixed.</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Part 1 -->
+            <section class="project-section bg-light" id="part-1">
+                <div class="container px-4 px-lg-5">
+                    <div class="section-heading row align-items-end g-4">
+                        <div class="col-lg-8">
+                            <p class="eyebrow text-primary">01 · Portrait perspective</p>
+                            <h2 class="section-title">Selfie: the wrong way vs. the right way</h2>
+                        </div>
+                        <div class="col-lg-4">
+                            <p class="section-note mb-0">Keep the face approximately the same size in both frames.</p>
+                        </div>
+                    </div>
+
+                    <div class="row g-4 mt-4">
+                        <div class="col-lg-6">
+                            <figure class="photo-card">
+                                <div class="photo-frame portrait">
+                                    <img class="project-photo" data-photo src="assets/img/part1-close.jpg" alt="Close-up selfie in an International House room, showing tousled hair after returning from retreat" />
+                                    <div class="photo-placeholder">
+                                        <span>Part 1 · Close</span>
+                                        <strong>Add part1-close.jpg</strong>
+                                    </div>
+                                </div>
+                                <figcaption>
+                                    <span class="caption-label">Close + wide</span>
+                                    <span class="caption-meta">Close viewpoint · Wide angle</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                        <div class="col-lg-6">
+                            <figure class="photo-card">
+                                <div class="photo-frame portrait">
+                                    <img class="project-photo" data-photo src="assets/img/part1-distance.jpg" alt="Selfie from farther away in an International House room, showing a man after returning from retreat" />
+                                    <div class="photo-placeholder">
+                                        <span>Part 1 · Far</span>
+                                        <strong>Add part1-distance.jpg</strong>
+                                    </div>
+                                </div>
+                                <figcaption>
+                                    <span class="caption-label">Far + zoomed</span>
+                                    <span class="caption-meta">Several feet away · Zoomed in</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Part 2 -->
+            <section class="project-section" id="part-2">
+                <div class="container px-4 px-lg-5">
+                    <div class="section-heading row align-items-end g-4">
+                        <div class="col-lg-8">
+                            <p class="eyebrow text-primary">02 · Architectural perspective</p>
+                            <h2 class="section-title">Compression across distance</h2>
+                        </div>
+                        <div class="col-lg-4">
+                            <p class="section-note mb-0">Keep the building approximately the same size in both frames.</p>
+                        </div>
+                    </div>
+
+                    <div class="row g-4 mt-4">
+                        <div class="col-lg-6">
+                            <figure class="photo-card">
+                                <div class="photo-frame landscape">
+                                    <img class="project-photo" data-photo src="assets/img/part2-zoomed.jpg" alt="Zoomed-in view of the Simpson Center facade from a distant viewpoint" />
+                                    <div class="photo-placeholder">
+                                        <span>Part 2 · Far</span>
+                                        <strong>Add part2-zoomed.jpg</strong>
+                                    </div>
+                                </div>
+                                <figcaption>
+                                    <span class="caption-label">Far + zoomed</span>
+                                    <span class="caption-meta">Distant viewpoint · Zoomed in</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                        <div class="col-lg-6">
+                            <figure class="photo-card">
+                                <div class="photo-frame landscape">
+                                    <img class="project-photo" data-photo src="assets/img/part2-wide.jpg" alt="Wide-angle view of the Simpson Center facade from a closer viewpoint" />
+                                    <div class="photo-placeholder">
+                                        <span>Part 2 · Near</span>
+                                        <strong>Add part2-wide.jpg</strong>
+                                    </div>
+                                </div>
+                                <figcaption>
+                                    <span class="caption-label">Near + wide</span>
+                                    <span class="caption-meta">Near viewpoint · Wide angle</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Part 3 -->
+            <section class="project-section dolly-section" id="part-3">
+                <div class="container px-4 px-lg-5">
+                    <div class="row justify-content-center text-center">
+                        <div class="col-lg-9">
+                            <p class="eyebrow text-accent">03 · Motion through stills</p>
+                            <h2 class="section-title text-white">The dolly zoom</h2>
+                            <p class="section-intro text-white-50">
+                                Move backward while zooming in, keeping the foreground subject at a consistent size.
+                            </p>
+                        </div>
+                    </div>
+
+                    <figure class="photo-card gif-card mt-5">
+                        <div class="photo-frame cinematic">
+                            <img class="project-photo" data-photo src="assets/img/dolly-zoom.gif" alt="Dolly zoom centered on a dedication stone seemingly standing the test of time" />
+                            <div class="photo-placeholder dark-placeholder">
+                                <span>Part 3 · Animated GIF</span>
+                                <strong>Add dolly-zoom.gif</strong>
+                            </div>
+                        </div>
+                        <figcaption>
+                            <span class="caption-label">Dolly zoom sequence</span>
+                            <span class="caption-meta">18 source frames · looping GIF</span>
+                        </figcaption>
+                    </figure>
+
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer bg-black text-center text-white-50">
+            <div class="container px-4 px-lg-5">
+                <p class="mb-2">Photographs and observations © 2026 <span class="editable">Ang Cheng Jun, Lucas</span>.</p>
+                <p class="template-credit mb-0">
+                    Adapted from
+                    <a href="https://startbootstrap.com/theme/grayscale/">Start Bootstrap Grayscale</a>,
+                    used under the <a href="licenses/startbootstrap-grayscale-MIT.txt">MIT License</a>.
+                </p>
+            </div>
+        </footer>
+
+        <!-- Bootstrap core JS -->
+        <script
+            src="js/bootstrap.bundle.min.js"
+            integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+            crossorigin="anonymous"
+        ></script>
+        <!-- Start Bootstrap theme behavior and project image fallbacks -->
+        <script src="js/scripts.js"></script>
+        <script src="js/project.js"></script>
+    </body>
+</html>
