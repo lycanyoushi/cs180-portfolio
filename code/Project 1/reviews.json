@@ -1,0 +1,19 @@
+{
+  "cathedral": {"status":"aligned","note":"Rooflines and the small foreground building align. The source is a low-resolution JPEG."},
+  "monastery": {"status":"aligned","note":"The towers, gate, and bridge align; a cool color cast remains in the original channel intensities."},
+  "tobolsk": {"status":"aligned","note":"The bridge and main buildings align. Fine timber edges retain slight colored fringes at this source resolution."},
+  "church": {"status":"aligned","note":"The church silhouette aligns. Horizontal changes in the water reflect movement between exposures."},
+  "emir": {"status":"failure","note":"Raw-pixel NCC chooses a wrong red-channel translation, producing two displaced faces. The edge-feature extension below corrects the large displacement."},
+  "harvesters": {"status":"aligned","note":"Most stationary scene structure aligns. Several people moved between exposures, so their faces and clothing retain local ghosts."},
+  "icon": {"status":"aligned","note":"The architectural frame and central display align. Small colored edges remain on fine reflective ornament."},
+  "ilemselga": {"status":"aligned","note":"The church roof, tower, and windows align. The scan retains a blue cast and peripheral damage."},
+  "melons": {"status":"aligned","note":"The stall, melons, and paving align. Fine roof texture and the subject contain some residual color fringing."},
+  "religous_painting": {"status":"aligned","note":"The painting and frame align. Uneven exposure and colored scan borders remain."},
+  "self_portrait": {"status":"aligned","note":"The stationary person, banks, and rocks align. Flowing water differs between exposures."},
+  "siren": {"status":"aligned","note":"The main flower clusters align. Fine leaves and background detail retain local fringes consistent with motion and imperfect translation."},
+  "three_generations": {"status":"aligned","note":"The three figures and buildings align. Small subject motion and the original color cast remain."},
+  "wharf": {"status":"aligned","note":"The dock planks and boat align. Water, vegetation, and peripheral scan blemishes remain imperfect."},
+  "cotton_mill": {"status":"aligned","note":"The machinery and room geometry align overall. Some high-contrast edges retain small red/cyan fringes at full resolution."},
+  "perm": {"status":"aligned","note":"The riverbank and buildings align overall. Boats, smoke, water, and a long plate scratch are not fully corrected by translation."},
+  "on_the_river": {"status":"aligned","note":"The tree trunks and riverbanks align. Leaves and reflections contain local color differences and possible motion."}
+}

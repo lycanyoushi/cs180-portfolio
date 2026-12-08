@@ -1,0 +1,22 @@
+{
+  "anagrams": [
+    [
+      "an oil painting of a lighthouse on a rocky coast at dusk",
+      "an oil painting of a violin resting on a wooden table"
+    ],
+    [
+      "a charcoal drawing of an owl perched on a branch",
+      "a charcoal drawing of a medieval castle with two towers"
+    ]
+  ],
+  "hybrids": [
+    [
+      "a black and white woodcut print of a butterfly with spread wings",
+      "a detailed black and white woodcut print of a Gothic cathedral"
+    ],
+    [
+      "a black and white engraving of a human eye",
+      "a detailed black and white engraving of a spiral galaxy filled with stars"
+    ]
+  ]
+}
